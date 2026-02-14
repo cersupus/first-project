@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@font-face{
+    font-family: 'Angst Normal Serif';
+    src: url('/fonts/Angst.woff2') format('woff2'),
+        url('/fonts/Angst.woff') format('woff');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+h1 {
+    font-family: 'Angst', sans-serif;
+    color: #A2975E;
+}
+body {
+    background-color: black;
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    font-family: 'Angst Normal Serif', sans-serif;
+    font-style: normal;
+}
+header{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-top: 26px;
+    font-family: 'Angst', sans-serif;
+    font-style: normal;
+}
+.headOfWeb{
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    width: 661px;
+    height: 66px;
+    border: 1px solid black;
+}
+div.headOfWeb a.buttonsForTraveling{ 
+    text-decoration: none;
+    color: black;               
+}
+.headOfWeb a.buttonsForTraveling:link{
+    color: white;
+    text-decoration: none;
+}
+.headOfWeb a.buttonsForTraveling:visited{
+    color: white;
+    text-decoration: none;
+}
+main {
+    width: 100%;
+    height: 881px;
+    position: relative;
+}
+.section1{
+    width: 100%;
+    height: 881px;
+    position: relative;
+    object-fit: cover;
+    display:block;
+    margin: 0 auto;
+    position:relative;
+}
+.section1::before{
+    content: "";
+    width: 100%;
+    background: url('pic/3b26be742ef270281d1ee9fdc861b592e18291b2.png') no-repeat center/cover;
+    height: 100%;
+    opacity: 32%;
+    z-index: -1;
+    position: absolute;
+    top:-40px;
+    margin: 0 auto;
+}
+.posForSection1{
+    width: 574px;
+    height: 574px;
+    position: relative;
+    top: 30%;
+    left: 15%;
+}
+.pSection1{
+    color: #ffffff;
+}
+.h1Section1{
+    font-size: 74px;
+}
+.pSection1{
+    font-family: 'Montserrat';
+    font-size: 18px;
+    font-weight: 400;
+    font-size: larger;
+}
+.buttonSection1{
+    width: 220px;
+    height: 63px;
+    border-radius: 15px;
+    border-color: #A2975E;
+    background-color: rgba(0, 0, 0, 0.00001%);
+    color: #A2975E;
+    font-size: 18.24px;
+}
+
